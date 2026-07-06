@@ -1,0 +1,1 @@
+# stac-planetary-computer-exercise
